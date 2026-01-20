@@ -15,7 +15,7 @@ __all__ = ["mount"]
 
 def mount(session):
     """Mount Google Workspace collaboration to an Amplifier session.
-    
+
     This module is not yet implemented.
     """
     raise NotImplementedError(
