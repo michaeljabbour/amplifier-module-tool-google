@@ -1,3 +1,5 @@
-"""Google Workspace provider (Coming Soon)."""
+"""Google Workspace provider."""
 
-# Placeholder for future implementation
+from .google import GoogleProvider, GoogleConfig
+
+__all__ = ["GoogleProvider", "GoogleConfig"]

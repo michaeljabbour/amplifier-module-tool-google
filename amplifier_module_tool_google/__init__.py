@@ -1,24 +1,27 @@
 """Amplifier Google Workspace collaboration module.
 
-🔜 Coming Soon!
-
-This module will provide Google Workspace integration:
-- Google Chat (channels/spaces)
-- Google Drive (files)
+Provides Google Workspace integration:
+- Google Chat (spaces, messaging)
+- Google Drive (documents, files)
 - Gmail (email)
-- Google Calendar (scheduling)
-- Google Tasks (task management)
+- Google Tasks
+- Admin SDK Directory (users)
 """
 
-__all__ = ["mount"]
+from amplifier_module_tool_collab_core import register_provider
+
+from .providers.google import GoogleProvider
+
+__all__ = ["GoogleProvider", "mount"]
+
+# Register provider with core module
+register_provider("google", GoogleProvider)
 
 
-def mount(session):
+def mount(session) -> None:
     """Mount Google Workspace collaboration to an Amplifier session.
 
-    This module is not yet implemented.
+    The provider is auto-registered on import. Tools from collab-core
+    can use provider_name='google' to access Google Workspace functionality.
     """
-    raise NotImplementedError(
-        "Google Workspace module is coming soon. "
-        "Use tool-collab-core (M365) or tool-slack for now."
-    )
+    pass  # Provider registration happens on import
