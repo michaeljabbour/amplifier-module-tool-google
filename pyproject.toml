@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "amplifier-module-tool-google"
+version = "0.1.0"
+description = "Google Workspace collaboration module for Amplifier (Coming Soon)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "Michael Jabbour" }
+]
+keywords = ["amplifier", "collaboration", "google", "workspace", "chat", "drive"]
+
+dependencies = [
+    "google-auth>=2.0.0",
+    "google-api-python-client>=2.0.0",
+    "httpx>=0.27.0",
+    "amplifier-module-tool-collab-core>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[project.entry-points."amplifier.modules"]
+tool-google = "amplifier_module_tool_google:mount"
+
+[project.urls]
+Homepage = "https://github.com/michaeljabbour/amplifier-module-tool-google"
+Repository = "https://github.com/michaeljabbour/amplifier-module-tool-google"
+
+[tool.hatch.build.targets.wheel]
+packages = ["amplifier_module_tool_google"]
