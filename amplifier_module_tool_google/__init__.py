@@ -9,7 +9,7 @@ Provides Google Workspace integration:
 """
 
 from amplifier_core import ModuleCoordinator
-from amplifier_module_tool_collab_core import register_provider
+from amplifier_collab_core import register_provider
 
 from .providers.google import GoogleProvider
 

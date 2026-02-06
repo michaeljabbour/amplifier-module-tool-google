@@ -15,7 +15,7 @@ authors = [
 keywords = ["amplifier", "collaboration", "google", "workspace", "chat", "drive", "gmail"]
 
 dependencies = [
-    "amplifier-module-tool-collab-core>=1.0.0",
+    "amplifier-collab-core>=1.0.0",
     "httpx>=0.27.0",
     "google-api-python-client>=2.100.0",
     "google-auth>=2.25.0",

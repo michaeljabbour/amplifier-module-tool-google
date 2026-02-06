@@ -11,7 +11,7 @@ from googleapiclient.discovery import build
 from googleapiclient.http import MediaIoBaseUpload
 import io
 
-from amplifier_module_tool_collab_core import (
+from amplifier_collab_core import (
     Channel,
     CollaborationProvider,
     Document,
