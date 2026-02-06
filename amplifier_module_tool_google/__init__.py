@@ -8,6 +8,7 @@ Provides Google Workspace integration:
 - Admin SDK Directory (users)
 """
 
+from amplifier_core import ModuleCoordinator
 from amplifier_module_tool_collab_core import register_provider
 
 from .providers.google import GoogleProvider
@@ -18,7 +19,7 @@ __all__ = ["GoogleProvider", "mount"]
 register_provider("google", GoogleProvider)
 
 
-def mount(session) -> None:
+async def mount(coordinator: ModuleCoordinator, config: dict) -> None:
     """Mount Google Workspace collaboration to an Amplifier session.
 
     The provider is auto-registered on import. Tools from collab-core
